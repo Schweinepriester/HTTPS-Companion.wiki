@@ -1,0 +1,4 @@
+- https://www.sitepoint.com/google-zx-write-node-shell-scripts/#:~:text=Note%3A%20the%20zx%20documentation%20suggests%20putting,in%20our%20script%20are%20coming%20from
+- https://dev.to/lakatos88/meet-zx-a-better-way-to-write-scripts-with-node-js-4mkb
+- https://blog.logrocket.com/writing-js-based-bash-scripts-zx/
+- https://blog.tericcabrel.com/write-a-better-bash-script-with-zx/
